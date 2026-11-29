@@ -28,3 +28,5 @@ python3 tools/extract_text.py <файл> --out work/sources/<имя>.md
 - `package-builder` — сборка и проверки.
 
 Запуск: `kimi --agent course-smith` или `kimi --agent-file .kimi-code/agents/course-smith.md`.
+
+Установка на другой машине: `INSTALL.md`; проверка: `bash tools/selfcheck.sh`.
