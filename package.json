@@ -1,0 +1,14 @@
+{
+  "name": "course-creator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CourseSmith: генерация учебных курсов и сборка пакетов cmi5 + SCORM 1.2",
+  "scripts": {
+    "build:demo": "python3 tools/build_course.py examples/demo/course.json",
+    "validate:demo": "node node_modules/scorm-kit/bin/scorm-kit.js cmi5 lint dist/emk-cmi5-demo-cmi5.zip --no-color"
+  },
+  "dependencies": {
+    "scorm-kit": "github:parthdhanani/scorm-kit"
+  },
+  "license": "UNLICENSED"
+}
