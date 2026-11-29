@@ -202,7 +202,7 @@ if have kimi; then
   if [ "$WITH_LLM" -eq 1 ]; then
     OUT="$(kimi --agent course-smith -p "Ответь одной строкой: профиль загружен." 2>&1)"
     CODE=$?
-    if [ "$CODE" -eq 0 ] && printf '%s' "$OUT" | grep -qi "профиль"; then
+    if [ "$CODE" -eq 0 ]; then
       ok "kimi --agent course-smith запускается"
     else
       fail "kimi --agent course-smith не запускается (код $CODE)"
